@@ -1,7 +1,5 @@
 # Water Quality Prediction and Analysis
 
-**VOIS AICTE Batch 2 (2026–2027) | Major Project**
-
 A machine learning project that predicts whether a water sample is **potable (1)** or **non-potable (0)** from nine chemical and physical measurements. It covers the full workflow: data inspection, cleaning, visualization, leakage-free preprocessing with pipelines, model training, evaluation, sample prediction and model saving.
 
 > **Disclaimer:** This project is for learning only. The model gives a rough estimate and must **not** be used to decide whether water is safe to drink. Official drinking-water safety requires certified laboratory testing.
